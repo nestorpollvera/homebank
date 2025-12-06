@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "type": "Cuenta Corriente",
+    "number": "ES12 3456 7890 1234 5678",
+    "balance": 5250.75,
+    "currency": "EUR"
+  },
+  {
+    "id": 2,
+    "type": "Cuenta Ahorros",
+    "number": "ES98 7654 3210 9876 5432",
+    "balance": 12500.30,
+    "currency": "EUR"
+  },
+  {
+    "id": 3,
+    "type": "Cuenta Dólares",
+    "number": "US12 3456 7890 1234 5678",
+    "balance": 3500.00,
+    "currency": "USD"
+  }
+]

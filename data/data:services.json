@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Electricidad",
+    "company": "Endesa",
+    "reference": "123456789"
+  },
+  {
+    "id": 2,
+    "name": "Agua",
+    "company": "Canal de Isabel II",
+    "reference": "987654321"
+  },
+  {
+    "id": 3,
+    "name": "Gas",
+    "company": "Naturgy",
+    "reference": "456789123"
+  },
+  {
+    "id": 4,
+    "name": "Internet",
+    "company": "Movistar",
+    "reference": "789123456"
+  },
+  {
+    "id": 5,
+    "name": "Teléfono",
+    "company": "Vodafone",
+    "reference": "321654987"
+  }
+]

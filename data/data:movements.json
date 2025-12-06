@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "accountId": 1,
+    "type": "transfer",
+    "concept": "Transferencia recibida",
+    "amount": 500.00,
+    "date": "2023-10-15",
+    "time": "14:30",
+    "destination": "Juan Pérez"
+  },
+  {
+    "id": 2,
+    "accountId": 1,
+    "type": "payment",
+    "concept": "Pago de luz",
+    "amount": -85.50,
+    "date": "2023-10-14",
+    "time": "09:15",
+    "destination": "Endesa"
+  },
+  {
+    "id": 3,
+    "accountId": 2,
+    "type": "deposit",
+    "concept": "Ingreso nómina",
+    "amount": 2150.00,
+    "date": "2023-10-10",
+    "time": "06:00",
+    "destination": "Empresa S.A."
+  },
+  {
+    "id": 4,
+    "accountId": 1,
+    "type": "transfer",
+    "concept": "Transferencia a amigo",
+    "amount": -100.00,
+    "date": "2023-10-05",
+    "time": "16:45",
+    "destination": "María García"
+  },
+  {
+    "id": 5,
+    "accountId": 3,
+    "type": "exchange",
+    "concept": "Cambio de divisa",
+    "amount": 3500.00,
+    "date": "2023-10-01",
+    "time": "11:20",
+    "destination": "EUR to USD"
+  }
+]

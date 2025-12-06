@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "María García",
+    "account": "ES99 8888 7777 6666 5555",
+    "bank": "Banco Popular"
+  },
+  {
+    "id": 2,
+    "name": "Carlos López",
+    "account": "ES11 2222 3333 4444 5555",
+    "bank": "BBVA"
+  },
+  {
+    "id": 3,
+    "name": "Ana Martínez",
+    "account": "ES66 7777 8888 9999 0000",
+    "bank": "Santander"
+  },
+  {
+    "id": 4,
+    "name": "Pedro Sánchez",
+    "account": "ES33 4444 5555 6666 7777",
+    "bank": "CaixaBank"
+  }
+]
